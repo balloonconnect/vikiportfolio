@@ -92,6 +92,15 @@ export const projects: Project[] = [
     years: "2026", role: "Product design, UX, plugin build", scope: "Discovery, UX, UI, Figma Plugin API", results: "19 issue groups found, 16 fixed in one undoable pass (mock file)",
     readTime: 7, accent: "#5b4fe0", cover: "/case/global-design-check/cover.png", coverBg: "#6257e9", caseStudy: base("Global Design Check"),
   },
+  {
+    slug: "mlr-page-creator",
+    layout: "mlr",
+    name: "MLR Page Creator",
+    tagline: "From finished artboards to one MLR-ready PDF.",
+    description: "A Figma plugin that turns finished desktop, tablet and mobile artboards, or captured website pages, into medical-legal-regulatory submission pages with fixed padding, outlines and sections, plus one combined PDF.",
+    years: "2026", role: "Product design, UX, plugin build", scope: "Discovery, UX, UI, Figma Plugin API", results: "Any artboard size, one PDF, originals never touched",
+    readTime: 7, accent: "#2f6fdb", cover: "/case/mlr-page-creator/cover.png", coverBg: "#2f6fdb", caseStudy: base("MLR Page Creator"),
+  },
 ];
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);

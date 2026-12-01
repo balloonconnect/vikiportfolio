@@ -30,4 +30,6 @@ export const play: { id: string; title: string; caption: string; href: string; s
   { id: "p12", title: "Component audit", caption: "Global Design Check · plugin", href: "/work/global-design-check", src: "/case/global-design-check/screens/07-components.png", ratio: 0.6000 },
   { id: "p13", title: "Prescriptions", caption: "MediSystem AI · mobile", href: "/work/medisystem-ai", src: "/case/medisystem-ai/pm/16-prescriptions.webp", ratio: 0.4621 },
   { id: "p14", title: "Accessibility", caption: "Global Design Check · plugin", href: "/work/global-design-check", src: "/case/global-design-check/screens/08-accessibility.png", ratio: 0.6000 },
+  { id: "p15", title: "Review artboards", caption: "MLR Page Creator · plugin", href: "/work/mlr-page-creator", src: "/case/mlr-page-creator/screens/04-review.png", ratio: 0.6557 },
+  { id: "p16", title: "PDF preview", caption: "MLR Page Creator · plugin", href: "/work/mlr-page-creator", src: "/case/mlr-page-creator/screens/08-done.png", ratio: 0.6557 },
 ];

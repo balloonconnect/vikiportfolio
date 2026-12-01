@@ -5,10 +5,10 @@ import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
 
 const S = "/case/global-design-check/screens";
-const W = 420, H = 700;
+const W0 = 420, H0 = 700;
 
 // Seven views: pick a card, see that tab in the plugin. Text is the original feature copy.
-export function ViewsExplorer({ items }: { items: { title: string; text: string; src: string }[] }) {
+export function ViewsExplorer({ items, w: W = W0, h: H = H0 }: { items: { title: string; text: string; src: string }[]; w?: number; h?: number }) {
   const [i, setI] = useState(0);
   const cur = items[i];
   return (
@@ -28,14 +28,14 @@ export function ViewsExplorer({ items }: { items: { title: string; text: string;
             <motion.img key={cur.src} src={cur.src} alt={`${cur.title} tab of the plugin`} width={W} height={H} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.18 }} className="h-auto w-full" />
           </AnimatePresence>
         </div>
-        <p className="mt-3 text-[14px] text-muted">{cur.title} tab · 420 px</p>
+        <p className="mt-3 text-[14px] text-muted">{cur.title} tab · {W} px</p>
       </div>
     </div>
   );
 }
 
 // Key states of the plugin. Click one to view it large.
-export function StatesRow({ items }: { items: { label: string; src: string }[] }) {
+export function StatesRow({ items, w: W = W0, h: H = H0 }: { items: { label: string; src: string }[]; w?: number; h?: number }) {
   const [open, setOpen] = useState<number | null>(null);
   useEffect(() => {
     if (open === null) return;
