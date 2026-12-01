@@ -8,11 +8,12 @@ import { Reveal } from "../Reveal";
 import { TemplatesExplorer } from "./medora/Templates";
 import { ComponentAnatomy } from "./medora/Anatomy";
 import { Swatches, TypeScale, GlobalTokens, SemanticTokens, Contrast, SpacingRadius, Grids, Elevation, IconGrid, ButtonMatrix, InputMatrix, SelectionMatrix, ThemePreview } from "./medora/Parts";
+import { SiteCase } from "./site/SiteCase";
 import { MlrCase } from "./mlr/MlrCase";
 import { ProtoFlows } from "./medisystem/Flows";
 import { Sec, P, Img, Video, Stats, Personas, Cards, Columns, Decisions, Features, Directions, Choose, Quotes, Callouts, Gallery, Grid, Compare, MoreWork, Shot, Steps, Pipeline } from "./blocks";
 
-export type LayoutId = "contracts" | "give" | "legalease" | "itm" | "transitstats" | "plugin" | "mlr" | "medisystem" | "medora";
+export type LayoutId = "contracts" | "give" | "legalease" | "itm" | "transitstats" | "plugin" | "mlr" | "site" | "medisystem" | "medora";
 type Layout = { toc: { id: string; label: string }[]; render: (p: Project) => React.ReactNode; bare?: boolean };
 const T = (...labels: string[]) => labels.map((l) => ({ id: l.toLowerCase().replace(/[^a-z0-9]+/g, "-"), label: l }));
 const S = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -287,8 +288,10 @@ const medora: Layout = {
 };
 
 
+const site: Layout = { toc: T("Overview", "At a glance", "Functionality", "Journeys", "Mobile", "Pros and cons", "UX review", "Recommendations", "More work"), render: (p) => <SiteCase p={p} /> };
+
 const mlr: Layout = { toc: T("Overview", "Problem", "Output", "Goals", "Approach", "Features", "How it works", "Rules", "Decisions", "Flows", "Outcomes", "Next steps", "Try it", "More work"), render: (p) => <MlrCase p={p} /> };
 
-export const layouts: Record<LayoutId, Layout> = { contracts, give, legalease, itm, transitstats, plugin, mlr, medisystem, medora };
+export const layouts: Record<LayoutId, Layout> = { contracts, give, legalease, itm, transitstats, plugin, mlr, site, medisystem, medora };
 export const layoutIds = Object.keys(layouts) as LayoutId[];
 void S;

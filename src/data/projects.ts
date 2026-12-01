@@ -101,6 +101,15 @@ export const projects: Project[] = [
     years: "2026", role: "Product design, UX, plugin build", scope: "Discovery, UX, UI, Figma Plugin API", results: "Any artboard size, one PDF, originals never touched",
     readTime: 7, accent: "#2f6fdb", cover: "/case/mlr-page-creator/cover.png", coverBg: "#2f6fdb", caseStudy: base("MLR Page Creator"),
   },
+  {
+    slug: "bcp-website",
+    layout: "site",
+    name: "BCP Website",
+    tagline: "A photography site that also runs bookings and payments.",
+    description: "A review of the Balloon Connect Photography website: artwall portfolio, AI assistant, customer order tracking, UPI payments and owner admin, with a feature-by-feature look at functionality, user experience, pros and cons.",
+    years: "2026", role: "UX review, product thinking", scope: "Functionality, UX, pros and cons", results: "Findings and a prioritised next-steps list",
+    readTime: 6, accent: "#c2410c", cover: "/case/bcp-website/cover.png", coverBg: "#ffe7d6", caseStudy: base("BCP Website"),
+  },
 ];
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
