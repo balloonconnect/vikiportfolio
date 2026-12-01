@@ -106,8 +106,8 @@ export const projects: Project[] = [
     layout: "site",
     name: "BCP Website",
     tagline: "A photography site that also runs bookings and payments.",
-    description: "A short look at the Balloon Connect Photography website, customer login and admin panel: how useful they are, and what they cost the photographer day to day.",
-    years: "2026", role: "UX review, product thinking", scope: "Website, customer login, admin panel", results: "Usefulness, photographer pain points, next fixes",
+    description: "How a photography studio runs the customer process and payments, and why I moved three separate platforms into one low-cost platform with a built-in CRM.",
+    years: "2026", role: "UX review, product thinking", scope: "Customer process, payments, one platform", results: "Three tools into one, with trade-offs and next steps",
     readTime: 6, accent: "#c2410c", cover: "/case/bcp-website/cover.png", coverBg: "#ffe7d6", caseStudy: base("BCP Website"),
   },
 ];

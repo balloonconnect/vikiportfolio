@@ -288,7 +288,7 @@ const medora: Layout = {
 };
 
 
-const site: Layout = { toc: T("Overview", "Website", "Customer login", "Admin panel", "Usefulness", "Photographer pain", "Next", "More work"), render: (p) => <SiteCase p={p} /> };
+const site: Layout = { toc: T("Overview", "Before", "Process", "Payments", "One platform", "Next", "More work"), render: (p) => <SiteCase p={p} /> };
 
 const mlr: Layout = { toc: T("Overview", "Problem", "Output", "Goals", "Approach", "Features", "How it works", "Rules", "Decisions", "Flows", "Outcomes", "Next steps", "Try it", "More work"), render: (p) => <MlrCase p={p} /> };
 
