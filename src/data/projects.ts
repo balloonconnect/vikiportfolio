@@ -106,8 +106,8 @@ export const projects: Project[] = [
     layout: "site",
     name: "BCP Website",
     tagline: "A photography site that also runs bookings and payments.",
-    description: "A review of the Balloon Connect Photography website: artwall portfolio, AI assistant, customer order tracking, UPI payments and owner admin, with a feature-by-feature look at functionality, user experience, pros and cons.",
-    years: "2026", role: "UX review, product thinking", scope: "Functionality, UX, pros and cons", results: "Findings and a prioritised next-steps list",
+    description: "A short look at the Balloon Connect Photography website, customer login and admin panel: how useful they are, and what they cost the photographer day to day.",
+    years: "2026", role: "UX review, product thinking", scope: "Website, customer login, admin panel", results: "Usefulness, photographer pain points, next fixes",
     readTime: 6, accent: "#c2410c", cover: "/case/bcp-website/cover.png", coverBg: "#ffe7d6", caseStudy: base("BCP Website"),
   },
 ];
