@@ -287,7 +287,7 @@ const medora: Layout = {
 };
 
 
-const mlr: Layout = { toc: T("Overview", "Problem", "Goals", "Approach", "Features", "How it works", "Rules", "Decisions", "Design system", "Prototype", "Outcomes", "Next steps", "Try it", "More work"), render: (p) => <MlrCase p={p} /> };
+const mlr: Layout = { toc: T("Overview", "Problem", "Output", "Goals", "Approach", "Features", "How it works", "Rules", "Decisions", "Flows", "Outcomes", "Next steps", "Try it", "More work"), render: (p) => <MlrCase p={p} /> };
 
 export const layouts: Record<LayoutId, Layout> = { contracts, give, legalease, itm, transitstats, plugin, mlr, medisystem, medora };
 export const layoutIds = Object.keys(layouts) as LayoutId[];

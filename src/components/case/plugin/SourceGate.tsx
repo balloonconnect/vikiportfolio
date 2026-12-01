@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Lock } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 
-const REPO = "https://github.com/balloonconnect/global-design-check";
+const GDC_REPO = "https://github.com/balloonconnect/global-design-check";
 // SHA-256 of "vgdc-source:" + password. The password itself is not stored anywhere in this code.
 const HASH = "b845edf7d5fb7ded45581ddedad6b0563e74d2f564ef38af5f1b0450ecacb996";
 
@@ -13,8 +13,8 @@ async function sha256(text: string) {
 }
 
 // "View the plugin source" asks for a password before opening the repository link.
-// This is a courtesy gate in the browser, not real access control (the repository itself is private).
-export function SourceGate() {
+// This is a courtesy gate in the browser, not real access control (the repository link is only a gate here).
+export function SourceGate({ repo = GDC_REPO }: { repo?: string }) {
   const [open, setOpen] = useState(false);
   const [value, setValue] = useState("");
   const [error, setError] = useState("");
@@ -31,7 +31,7 @@ export function SourceGate() {
     e.preventDefault();
     if (Date.now() < lockedUntil) { setError("Too many attempts. Try again in a moment."); return; }
     const ok = (await sha256("vgdc-source:" + value)) === HASH;
-    if (ok) { window.open(REPO, "_blank", "noopener,noreferrer"); close(); setFails(0); return; }
+    if (ok) { window.open(repo, "_blank", "noopener,noreferrer"); close(); setFails(0); return; }
     const n = fails + 1; setFails(n); setValue(""); setError("Incorrect password.");
     if (n >= 5) { setLockedUntil(Date.now() + 15000); setFails(0); setError("Too many attempts. Try again in 15 seconds."); }
     input.current?.focus();
