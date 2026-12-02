@@ -179,7 +179,7 @@ const medisystem: Layout = {
     </Sec>
     <Sec id="impact" title="At a glance">
       <OutcomeStats items={[[54, "Screens designed"], [30, "Component sets", "+"], [3, "Prototype surfaces"]]} />
-      <div className="mt-8 grid gap-4 md:grid-cols-3">{[["Role", "Senior UI/UX & AI Designer (solo)"], ["Platforms", "Desktop web 1440 · Mobile 390"], ["Status", "Concept. Not user-tested."]].map(([k, v]) => <div key={k} className="border-t border-secondary pt-4"><p className="text-[13px] uppercase tracking-[0.08em] text-muted">{k}</p><p className="mt-1 text-[17px]">{v}</p></div>)}</div>
+      <div className="mt-8 grid gap-4 md:grid-cols-3">{[["Role", "Design System Specialist & Plugin Developer (solo)"], ["Platforms", "Desktop web 1440 · Mobile 390"], ["Status", "Concept. Not user-tested."]].map(([k, v]) => <div key={k} className="border-t border-secondary pt-4"><p className="text-[13px] uppercase tracking-[0.08em] text-muted">{k}</p><p className="mt-1 text-[17px]">{v}</p></div>)}</div>
     </Sec>
     <Sec id="problem" title="The gap is understanding, not access">
       <P>Records and booking are widely available. Making sense of results is not. Patients see values without context, and doctors receive reports with little structure.</P>

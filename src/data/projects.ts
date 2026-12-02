@@ -70,7 +70,7 @@ export const projects: Project[] = [
     name: "MediSystem AI",
     tagline: "Better understanding. More connected care.",
     description: "A concept patient and doctor product that explains medical reports in plain language, with source traceability and clinician review. Sample data only.",
-    years: "2025", role: "Senior UI/UX & AI Designer (solo)", scope: "Research, UX, UI, design system, prototype", results: "54 screens, ~30 components, clickable prototype (concept)",
+    years: "2025", role: "Design System Specialist & Plugin Developer (solo)", scope: "Research, UX, UI, design system, prototype", results: "54 screens, ~30 components, clickable prototype (concept)",
     readTime: 6, accent: "#0f766e", cover: "/case/medisystem-ai/cover.png", coverBg: "#ffffff", caseStudy: base("MediSystem AI"),
   },
   {
@@ -80,7 +80,7 @@ export const projects: Project[] = [
     name: "MEDORA Design System",
     tagline: "A scalable healthcare design system: tokens, atomic components, slots and governance.",
     description: "An atomic design system that brings together semantic tokens, reusable components and color modes in one scalable UI foundation.",
-    years: "2026", role: "Senior UI/UX & AI Designer", scope: "Design system: tokens, components, slots, governance", results: "54 components, 165 variants, 300+ variables",
+    years: "2026", role: "Design System Specialist & Plugin Developer", scope: "Design system: tokens, components, slots, governance", results: "54 components, 165 variants, 300+ variables",
     readTime: 8, accent: "#2563eb", cover: "/case/medora-design-system/cover.png", coverBg: "#f3f5fb", caseStudy: base("MEDORA Design System"),
   },
   {

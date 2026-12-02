@@ -206,7 +206,7 @@ export function MedoraPage({ p }: { p: Project }) {
       <section className="relative overflow-hidden py-24 text-center text-white" style={{ background: BL }}><Wrap>
         <h2 className="text-[clamp(52px,11vw,140px)] font-extrabold leading-none tracking-[-0.03em]">Thank You!</h2>
         <p className="mt-6 text-[18px] font-medium">MEDORA Design System · Tokens · Components · Themes</p>
-        <p className="mt-2 text-[15px]" style={{ opacity: 0.85 }}>Vignesh K · Senior UI/UX & AI Designer</p>
+        <p className="mt-2 text-[15px]" style={{ opacity: 0.85 }}>Vignesh K · Design System Specialist & Plugin Developer</p>
       </Wrap></section>
       <Band id="figma" tone="white"><Wrap><FigmaEmbed url={p.figma!} title="Medora Design System" /></Wrap></Band>
       <Band id="more-work" tone="grey"><Wrap><p className="mb-6 text-[28px] font-semibold">More of my work</p><MoreWork current={p.slug} /></Wrap></Band>
